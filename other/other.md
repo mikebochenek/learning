@@ -174,6 +174,8 @@ toc ?
 - https://github.com/AFK-surf/xnulinux
 - https://github.com/mikuta0407/win4wine 
 - https://github.com/samcorcos/legatum/issues/147
+- https://github.com/convex/convex-backend-skill/issues/64
+- https://github.com/progrium/9ux
 
 # codeberg
 - https://codeberg.org/wvhulle/bootvine

@@ -176,6 +176,8 @@ toc ?
 - https://github.com/samcorcos/legatum/issues/147
 - https://github.com/convex/convex-backend-skill/issues/64
 - https://github.com/progrium/9ux
+- https://github.com/p-e-w/heretic/issues/601
+- https://github.com/dwmkerr/hacker-laws
 
 # codeberg
 - https://codeberg.org/wvhulle/bootvine

@@ -181,6 +181,8 @@ toc ?
 
 # codeberg
 - https://codeberg.org/wvhulle/bootvine
+- https://codeberg.org/zesterer
+- https://codeberg.org/fitguy/Chompass
 
 # interesting papers from arXiv 
 - [Exact Flow Linear Attention: Exact Solution from Continuous-Time Dynamics](https://arxiv.org/html/2512.12602v4)

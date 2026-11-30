@@ -16,21 +16,20 @@
 
 namespace fs = std::filesystem;
 
-// ── 1. std::string_view ───────────────────────────────────────────────────────
+// 1. std::string_view 
 // A non-owning read-only view into a string — no heap allocation
 void greet(std::string_view name) {
     std::cout << "Hello, " << name << "\n";
 }
 
-// ── 2. std::optional ──────────────────────────────────────────────────────────
+// 2. std::optional 
 // Represents a value that may or may not be present — replaces sentinel / pointer tricks
 std::optional<int> parse_int(const std::string& s) {
     try { return std::stoi(s); }
     catch (...) { return std::nullopt; }
 }
 
-// ── 3. std::variant ───────────────────────────────────────────────────────────
-// A type-safe union — holds exactly one of several possible types
+// 3. std::variant ── A type-safe union — holds exactly one of several possible types
 using Number = std::variant<int, double, std::string>;
 
 void print_number(const Number& n) {
@@ -39,7 +38,7 @@ void print_number(const Number& n) {
     }, n);
 }
 
-// ── 4. std::any ───────────────────────────────────────────────────────────────
+// 4. std::any  
 // Holds a value of any copyable type (think: type-safe void*)
 void any_demo() {
     std::any a = 42;
@@ -48,7 +47,7 @@ void any_demo() {
     std::cout << "any string: " << std::any_cast<std::string>(a) << "\n";
 }
 
-// ── 5. Structured bindings ────────────────────────────────────────────────────
+// 5. Structured bindings 
 // Unpack tuples, pairs, structs, and arrays directly into named variables
 void structured_bindings_demo() {
     std::map<std::string, int> scores = {{"Alice", 95}, {"Bob", 87}};
@@ -59,7 +58,7 @@ void structured_bindings_demo() {
     std::cout << a << " " << b << " " << c << "\n";
 }
 
-// ── 6. if / switch with initialiser ──────────────────────────────────────────
+// 6. if / switch with initialiser 
 // Declare a variable scoped to the if-block, just like for-loop initialisers
 void if_init_demo() {
     if (auto val = parse_int("123"); val.has_value())
@@ -68,7 +67,7 @@ void if_init_demo() {
         std::cout << "parse failed\n";
 }
 
-// ── 7. Fold expressions ───────────────────────────────────────────────────────
+// 7. Fold expressions 
 // Compact variadic template expansion over a binary operator
 template<typename... Args>
 auto sum(Args... args) { return (... + args); }
@@ -76,7 +75,7 @@ auto sum(Args... args) { return (... + args); }
 template<typename... Args>
 void print_all(Args&&... args) { (std::cout << ... << args); std::cout << "\n"; }
 
-// ── 8. if constexpr ───────────────────────────────────────────────────────────
+// 8. if constexpr 
 // Compile-time branch — only the matching branch is instantiated
 template<typename T>
 void describe(T val) {
@@ -88,13 +87,13 @@ void describe(T val) {
         std::cout << "unknown type\n";
 }
 
-// ── 9. Inline variables ───────────────────────────────────────────────────────
+// 9. Inline variables 
 // Can now define a static variable in a header without violating ODR
 struct Config {
     inline static int max_connections = 100;  // no separate .cpp definition needed
 };
 
-// ── 10. Class template argument deduction (CTAD) ──────────────────────────────
+// 10. Class template argument deduction (CTAD) 
 // Compiler deduces template args from the constructor — no need for make_pair etc.
 void ctad_demo() {
     std::pair  p  = {42, 3.14};          // deduced as pair<int, double>
@@ -103,29 +102,29 @@ void ctad_demo() {
     std::cout << "vector size: " << v.size() << "\n";
 }
 
-// ── 11. std::filesystem ───────────────────────────────────────────────────────
+// 11. std::filesystem 
 void filesystem_demo() {
     fs::path p = fs::current_path();
     std::cout << "cwd: " << p << "\n";
     std::cout << "exists: " << std::boolalpha << fs::exists(p) << "\n";
 }
 
-// ── 12. Parallel algorithms (execution policies) ──────────────────────────────
+// 12. Parallel algorithms (execution policies) 
 // std::sort, std::transform, etc. accept an execution policy for parallelism.
 // Requires linking -ltbb on Linux; shown here for reference:
 //   std::sort(std::execution::par, v.begin(), v.end());
 
-// ── 13. std::clamp ────────────────────────────────────────────────────────────
+// 13. std::clamp 
 void clamp_demo() {
     std::cout << "clamp(15, 0, 10) = " << std::clamp(15, 0, 10) << "\n";
     std::cout << "clamp(-3, 0, 10) = " << std::clamp(-3, 0, 10) << "\n";
 }
 
-// ── 14. [[nodiscard]] / [[maybe_unused]] attributes ──────────────────────────
+// 14. [[nodiscard]] / [[maybe_unused]] attributes 
 [[nodiscard]] int important_result() { return 42; }
 void use_attributes([[maybe_unused]] int x) { /* x intentionally unused */ }
 
-// ─────────────────────────────────────────────────────────────────────────────
+
 int main() {
     greet("world");                          // 1. string_view : no copy made
     greet(std::string("from std::string"));  // works with std::string too

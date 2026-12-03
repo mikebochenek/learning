@@ -178,6 +178,7 @@ toc ?
 - https://github.com/progrium/9ux
 - https://github.com/p-e-w/heretic/issues/601
 - https://github.com/dwmkerr/hacker-laws
+- https://github.com/Vinay-Umrethe/heretic
 
 # codeberg
 - https://codeberg.org/wvhulle/bootvine

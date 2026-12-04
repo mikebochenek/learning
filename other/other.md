@@ -179,6 +179,7 @@ toc ?
 - https://github.com/p-e-w/heretic/issues/601
 - https://github.com/dwmkerr/hacker-laws
 - https://github.com/Vinay-Umrethe/heretic
+- https://github.com/albertominetti
 
 # codeberg
 - https://codeberg.org/wvhulle/bootvine

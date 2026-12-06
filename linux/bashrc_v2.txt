@@ -1,5 +1,7 @@
 PS1="[ \d \t \w ] "
 
+PS1="\[\033[1;30m\]\342\224\214(\[\033[0;0m\]\@ \d\[\033[1;30m\])\342\224\200(\[\033[0;0m\]\u@\h\[\033[1;30m\])\342\224\200(\[\033[0;m\]\w\$(__git_ps1 '\[\033[0;33m\]:%s')\[\033[1;30m\])\n\342\224\224(\[\033[0;33m\]\!\[\033[1;30m\]\[\033[1;30m\])\342\224\200\[\033[0;m\]\$ "
+
 alias dropbox='~/.dropbox-dist/dropboxd &'
 alias idone='cd ~/code/idonep && ~/tools/play-2.2.6/play'
 alias presto='cd ~/Documents/prestop && ~/tools/play-2.2.6/play'

@@ -14,8 +14,13 @@ zig c++ gl_demo.cpp -o gl_demo.exe -target x86_64-windows-gnu -lopengl32 -lgdi32
 // Build (MSVC, Developer Command Prompt):
 //   cl gl_demo.cpp opengl32.lib gdi32.lib user32.lib
 
-#include <windows.h>
-#include <gl/gl.h>
+#ifdef _WIN32
+    #include <windows.h>
+    #include <gl/gl.h>
+#else
+    #include <GL/glut.h>
+#endif
+
 #include <math.h>
 
 HDC hDC;

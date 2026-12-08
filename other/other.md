@@ -180,6 +180,8 @@ toc ?
 - https://github.com/dwmkerr/hacker-laws
 - https://github.com/Vinay-Umrethe/heretic
 - https://github.com/albertominetti
+- https://github.com/openai/mcpfs
+- https://github.com/Divyanshg01/Opengl-Project-Template
 
 # codeberg
 - https://codeberg.org/wvhulle/bootvine

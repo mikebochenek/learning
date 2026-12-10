@@ -182,6 +182,9 @@ toc ?
 - https://github.com/albertominetti
 - https://github.com/openai/mcpfs
 - https://github.com/Divyanshg01/Opengl-Project-Template
+- https://github.com/QwenLM/Qwen-SVG
+- https://github.com/nats-io/nats.net
+- https://github.com/QwenLM/Qwen-SVG
 
 # codeberg
 - https://codeberg.org/wvhulle/bootvine

@@ -185,6 +185,8 @@ toc ?
 - https://github.com/QwenLM/Qwen-SVG
 - https://github.com/nats-io/nats.net
 - https://github.com/QwenLM/Qwen-SVG
+- https://github.com/lostfnm/hotd0g
+- https://github.com/slatedb/slatedb
 
 # codeberg
 - https://codeberg.org/wvhulle/bootvine

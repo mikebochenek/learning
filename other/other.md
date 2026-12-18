@@ -187,6 +187,16 @@ toc ?
 - https://github.com/QwenLM/Qwen-SVG
 - https://github.com/lostfnm/hotd0g
 - https://github.com/slatedb/slatedb
+- https://github.com/erost
+- https://github.com/giancarloromeo
+- https://github.com/denysvitali
+- https://github.com/Seldaek
+- https://github.com/dym-ok
+- https://github.com/luxus
+- https://github.com/latonz
+- https://github.com/fabiofederici
+- https://github.com/kalekdev
+
 
 # codeberg
 - https://codeberg.org/wvhulle/bootvine

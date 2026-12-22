@@ -196,7 +196,8 @@ toc ?
 - https://github.com/latonz
 - https://github.com/fabiofederici
 - https://github.com/kalekdev
-
+- https://github.com/earendil-works/pi
+- https://github.com/day50-dev/unrefuse
 
 # codeberg
 - https://codeberg.org/wvhulle/bootvine

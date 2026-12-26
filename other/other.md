@@ -198,6 +198,8 @@ toc ?
 - https://github.com/kalekdev
 - https://github.com/earendil-works/pi
 - https://github.com/day50-dev/unrefuse
+- https://github.com/aws-samples/amazon-ai-samples/tree/main/Ergo
+- https://github.com/QAInsights/awesome-ai-tools/
 
 # codeberg
 - https://codeberg.org/wvhulle/bootvine

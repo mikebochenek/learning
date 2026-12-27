@@ -200,6 +200,7 @@ toc ?
 - https://github.com/day50-dev/unrefuse
 - https://github.com/aws-samples/amazon-ai-samples/tree/main/Ergo
 - https://github.com/QAInsights/awesome-ai-tools/
+- https://github.com/derekwsgray/promotional-video
 
 # codeberg
 - https://codeberg.org/wvhulle/bootvine

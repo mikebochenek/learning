@@ -201,6 +201,8 @@ toc ?
 - https://github.com/aws-samples/amazon-ai-samples/tree/main/Ergo
 - https://github.com/QAInsights/awesome-ai-tools/
 - https://github.com/derekwsgray/promotional-video
+- https://github.com/AndreiAvadanei/loona-robot/blob/main/docs/re/app-protocol/README.md
+- https://github.com/xraymemory/shrooms.md
 
 # codeberg
 - https://codeberg.org/wvhulle/bootvine

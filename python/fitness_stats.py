@@ -54,6 +54,7 @@ start = datetime.strptime('01.01.2026', "%d.%m.%Y")
 count2024=0
 count2025=0
 count2026=0
+count2027=0
 
 for d in df.iterrows(): # it ain't pretty, but does the job 
     date = d[1].iloc[2]  # d[1][2]
@@ -65,6 +66,10 @@ for d in df.iterrows(): # it ain't pretty, but does the job
 
     if (isinstance(date, str) and ('2026' in date)):
         count2026 += 1
+
+    if (isinstance(date, str) and ('2027' in date)):
+        count2027 += 1
+
         dObj = datetime.strptime(date, "%d.%m.%Y")
         diff = dObj - start 
         idx = types.index(d[1].iloc[4]) if d[1].iloc[4] in types else 1 # default empty to easy (biking) https://claude.ai/chat/dc7f2b9d-4631-43d7-91cf-36dde1c455f7

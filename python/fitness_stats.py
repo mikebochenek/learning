@@ -44,12 +44,12 @@ events = pd.Series(np.random.randn(len(days)), index=days)
 # example #2  https://stackoverflow.com/questions/32485907/matplotlib-and-numpy-create-a-calendar-heatmap
 import july
 from july.utils import date_range
-dates = date_range("2026-01-01", "2026-12-31")
+dates = date_range("2027-01-01", "2027-12-31")
 data = np.random.randint(0, 1, len(dates))
 
 # events = pd.to_datetime(df.head(8).get('date'),format="%d.%m.%Y")
 types = ['','biking', 'swimming','running','football', 'basketball']
-start = datetime.strptime('01.01.2026', "%d.%m.%Y")
+start = datetime.strptime('01.01.2027', "%d.%m.%Y")
 
 count2024=0
 count2025=0
@@ -96,7 +96,8 @@ if len(sys.argv) > 1 and sys.argv[1] == "--pickle":
 
 print ('\t', datetime.now(), '2026:', count2026, '2025:', count2025, '2024:', count2024, 'total fitness entries:', len(df), 
     ' - 2024 avg:', round((count2024*1.0/(52-7)), 2), '2025 avg:', round((count2025*1.0/(52)), 2),
-    '2026 avg:', round((count2026*1.0/(week_of_year)), 2),
+    '2026 avg:', round((count2026*1.0/(52)), 2),
+    '2027 avg:', round((count2027*1.0/(52-week_of_year)), 2),
     '\n\t', int((datetime.now() - startTime).total_seconds() * 1000), 
     'ms expired, on', platform.system(), platform.release(), 'created:', outfilename)
 # min 2024 1,Thursday,15.02.2024,,running (a.k.a. where it all started - week #7)
@@ -121,15 +122,17 @@ year_start = datetime(year, 1, 1)
 total = 0
 for _, row in df.dropna(subset=["date"]).iterrows():
     date = row["date"].to_pydatetime()
-    if date.year == year:
-        total += int(row["sum"])
+    total += int(row["sum"])
+    if date.year == year: # and year == 2027:
         v = int(row["sum"])
         if v < 4:
             v = 3
         if v > 8:
             v = 8
         v = v / 2
-        data[(date - year_start).days] += v
+        if year == 2027:
+            data[(date - year_start).days] += v
+
 
 july.heatmap(dates, data, title="Fitness Lifting", cmap="golden")
 plt.savefig(outfilename)

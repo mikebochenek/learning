@@ -203,6 +203,7 @@ toc ?
 - https://github.com/derekwsgray/promotional-video
 - https://github.com/AndreiAvadanei/loona-robot/blob/main/docs/re/app-protocol/README.md
 - https://github.com/xraymemory/shrooms.md
+- https://github.com/openai/codex/issues/71902
 
 # codeberg
 - https://codeberg.org/wvhulle/bootvine

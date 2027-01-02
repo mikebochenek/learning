@@ -9,11 +9,12 @@
             { "match": "\\.go$",  "cmd": "go run ${file}" },
             { "match": "\\.zig$", "cmd": "zig run ${file}" },
             { "match": "\\.rs$",  "cmd": "cd ${fileDirname}/.. && cargo run" },
+            { "match": "\\.jl$",  "cmd": "julia ${file}" },
             { "match": "\\.c$",   "cmd": "zig cc ${file} && a.exe" },
             { "match": "\\.java$","cmd": "java ${file}" },
             { "match": "\\.jsh$", "cmd": "jshell ${file} --show-version --execution local" },
             { "match": "\\.cpp$", "cmd": "zig c++ ${file} && a.exe" },
-            { "match": "\\.py$",  "cmd": "C:\\ProgramData\\anaconda3\\python ${file}" }
+            { "match": "\\.py$",  "cmd": "C:\\Users\\User\\.conda\\envs\\third\\python.exe ${file}" }
         ]
     },
     "extensions.ignoreRecommendations": true,
@@ -23,6 +24,22 @@
         "/^Set-Location 'C:\\\\dev\\\\code\\\\mydjango'; python manage\\.py check; if \\(\\$LASTEXITCODE -eq 0\\) \\{ python manage\\.py makemigrations --check --dry-run --noinput \\}$/": {
             "approve": true,
             "matchCommandLine": true
+        },
+        "ForEach-Object": true
+    },
+    "chat.agentSessions.showExternal": "recent",
+    "chat.tools.urls.autoApprove": {
+        "https://api.github.com": {
+            "approveRequest": true,
+            "approveResponse": false
+        },
+        "https://raw.githubusercontent.com": {
+            "approveRequest": true,
+            "approveResponse": false
+        },
+        "https://github.com": {
+            "approveRequest": true,
+            "approveResponse": false
         }
     }
 }

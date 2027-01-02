@@ -204,6 +204,7 @@ toc ?
 - https://github.com/AndreiAvadanei/loona-robot/blob/main/docs/re/app-protocol/README.md
 - https://github.com/xraymemory/shrooms.md
 - https://github.com/openai/codex/issues/71902
+- https://github.com/virgilvox/starcraft-ghost-restored
 
 # codeberg
 - https://codeberg.org/wvhulle/bootvine
